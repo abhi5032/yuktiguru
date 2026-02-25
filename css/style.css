@@ -388,7 +388,7 @@ a {
   cursor: pointer;
 }
 
-.cta-button {
+.hero-cta-button {
   background-color: #c7222d;
   font-size: 1rem;
   padding: 15px 30px;
@@ -399,7 +399,7 @@ a {
   transition: all 0.3s ease;
 }
 
-.hero-cta:hover .cta-button {
+.hero-cta:hover .hero-cta-button {
   background-color: rgb(255, 55, 55);
 }
 
@@ -423,6 +423,74 @@ a {
 
 .hero-cta:hover .arrow-icon {
   transform: rotate(45deg);
+}
+
+/* -- Animation -- */
+.hero-word,
+.hero-button,
+.hero-tagline,
+.hero-image {
+  opacity: 0;
+}
+
+.animations-ready .hero-word {
+  animation: wordSlideUp 0.6s ease-out forwards;
+}
+
+.animations-ready .hero-button {
+  animation: buttonSlideUp 0.8s ease-out forwards;
+}
+
+.animations-ready .hero-image {
+  animation: imageSlideUp 1s ease-out forwards;
+}
+
+.animations-ready .hero-tagline {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+@keyframes wordSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+    filter: blur(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+@keyframes buttonSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes imageSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
 }
 
 /* ----------------------- About Us Section ----------------------- */
@@ -481,6 +549,27 @@ a {
   height: 100%;
   object-fit: cover;
   display: block;
+}
+
+/* About Section Animations */
+.about-animate {
+    opacity: 0;
+}
+
+.about-animate.animate-in {
+    animation: wordSlideUp 0.6s ease-out forwards;
+}
+
+.about-tagline.animate-in {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+.about-list.animate-in {
+    animation: buttonSlideUp 0.8s ease-out forwards;
+}
+
+.about-image.animate-in {
+    animation: imageSlideUp 1s ease-out forwards;
 }
 
 /* ----------------------- Tablet Responsive ----------------------- */
@@ -646,6 +735,31 @@ a {
 .offerings-section .card-content p {
   text-align: justify;
   line-height: 1.6;
+}
+
+/* Offerings Section Animations */
+.offerings-animate {
+    opacity: 0;
+}
+
+.offerings-animate.animate-in {
+    animation: wordSlideUp 0.6s ease-out forwards;
+}
+
+.offerings-card.animate-in {
+    animation: cardSlideUp 0.8s ease-out forwards;
+}
+
+/* Card specific animation */
+@keyframes cardSlideUp {
+    0% {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 /* ----------------------- Tablet Responsive ----------------------- */
@@ -830,6 +944,19 @@ a {
   font-size: 1rem;
 }
 
+/* Programs Section Animations */
+.programs-animate {
+    opacity: 0;
+}
+
+.programs-animate.animate-in {
+    animation: wordSlideUp 0.6s ease-out forwards;
+}
+
+.programs-card.animate-in {
+    animation: cardSlideUp 0.8s ease-out forwards;
+}
+
 /* ----------------------- Why Choose Us Section ----------------------- */
 
 .why-us-section {
@@ -922,6 +1049,23 @@ a {
 
 .Fourth .hero-cta {
   margin: 1.5rem 0 0 0;
+}
+
+/* Why Us Section Animations */
+.why-us-animate {
+    opacity: 0;
+}
+
+.why-us-animate.animate-in {
+    animation: wordSlideUp 0.6s ease-out forwards;
+}
+
+.why-us-card.animate-in {
+    animation: cardSlideUp 0.8s ease-out forwards;
+}
+
+.why-us-button.animate-in {
+    animation: buttonSlideUp 0.8s ease-out forwards;
 }
 
 /* ----------------------- Tablet Responsive ----------------------- */
@@ -1156,6 +1300,23 @@ a {
   border-color: rgb(255, 55, 55);
   transform: translateY(-2px);
   box-shadow: 0 4px 12px rgba(199, 34, 45, 0.4);
+}
+
+/* CTA Section Animations */
+.cta-animate {
+    opacity: 0;
+}
+
+.cta-animate.animate-in {
+    animation: wordSlideUp 0.6s ease-out forwards;
+}
+
+.cta-text.animate-in {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+.cta-buttons-group.animate-in {
+    animation: buttonSlideUp 0.8s ease-out forwards;
 }
 
 /* ----------------------- Tablet Responsive ----------------------- */
@@ -1625,6 +1786,27 @@ footer .contact-details img {
   margin-bottom: 40px;
 }
 
+/* Services Hero Section Animations */
+.services-hero-animate {
+    opacity: 0;
+}
+
+.services-hero-animate.animate-in {
+    animation: wordSlideUp 0.6s ease-out forwards;
+}
+
+.services-hero-word {
+    opacity: 0;
+}
+
+.services-hero.animations-ready .services-hero-word {
+    animation: wordSlideUp 0.6s ease-out forwards;
+}
+
+.services-hero-text.animate-in {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
 .training-modules-section {
   width: 100%;
   padding: 40px 0;
@@ -1696,6 +1878,23 @@ footer .contact-details img {
   line-height: 1.6;
 }
 
+/* Training Modules Section Animations */
+.training-animate {
+    opacity: 0;
+}
+
+.training-animate.animate-in {
+    animation: wordSlideUp 0.6s ease-out forwards;
+}
+
+.training-subtitle.animate-in {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+.training-module.animate-in {
+    animation: cardSlideUp 0.8s ease-out forwards;
+}
+
 .delivery-formats-section {
   width: 100%;
   padding: 40px 0;
@@ -1732,6 +1931,19 @@ footer .contact-details img {
 .format-card p {
   line-height: 1.6;
   color: rgb(60, 60, 60);
+}
+
+/* Delivery Formats Section Animations */
+.delivery-animate {
+    opacity: 0;
+}
+
+.delivery-animate.animate-in {
+    animation: wordSlideUp 0.6s ease-out forwards;
+}
+
+.delivery-format.animate-in {
+    animation: cardSlideUp 0.8s ease-out forwards;
 }
 
 /* Trainer Services Section */
@@ -1783,6 +1995,51 @@ footer .contact-details img {
   margin-bottom: 15px;
   line-height: 1.7;
   margin-left: 20px;
+}
+
+/* Trainer Services Section Animations */
+.trainer-animate {
+    opacity: 0;
+}
+
+.trainer-animate.animate-in {
+    animation: wordSlideUp 0.6s ease-out forwards;
+}
+
+.trainer-subtitle.animate-in {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+.trainer-content-left.animate-in {
+    animation: slideInLeft 0.8s ease-out forwards;
+}
+
+.trainer-content-right.animate-in {
+    animation: slideInRight 0.8s ease-out forwards;
+}
+
+/* Slide in from left animation */
+@keyframes slideInLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Slide in from right animation */
+@keyframes slideInRight {
+    0% {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
 }
 
 .institutional-section {
@@ -1848,6 +2105,40 @@ footer .contact-details img {
 .methodology-card p {
   line-height: 1.6;
   color: rgb(60, 60, 60);
+}
+
+/* Institutional Section Animations */
+.institutional-animate {
+    opacity: 0;
+}
+
+.institutional-animate.animate-in {
+    animation: wordSlideUp 0.6s ease-out forwards;
+}
+
+.institutional-subtitle.animate-in {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+.institutional-card.animate-in {
+    animation: cardSlideUp 0.8s ease-out forwards;
+}
+
+/* Methodology Section Animations */
+.methodology-animate {
+    opacity: 0;
+}
+
+.methodology-animate.animate-in {
+    animation: wordSlideUp 0.6s ease-out forwards;
+}
+
+.methodology-subtitle.animate-in {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+.methodology-item.animate-in {
+    animation: cardSlideUp 0.8s ease-out forwards;
 }
 
 /* Customization Section */
@@ -1980,6 +2271,82 @@ footer .contact-details img {
   }
 }
 
+/* Customization Section Animations */
+.customization-animate {
+    opacity: 0;
+}
+
+.customization-animate.animate-in {
+    animation: wordSlideUp 0.6s ease-out forwards;
+}
+
+.customization-subtitle.animate-in {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+.customization-card.animate-in {
+    animation: cardSlideUp 0.8s ease-out forwards;
+}
+
+/* Pathway Section Animations */
+.pathway-animate {
+    opacity: 0;
+}
+
+.pathway-animate.animate-in {
+    animation: wordSlideUp 0.6s ease-out forwards;
+}
+
+.pathway-card.animate-in {
+    animation: pathwaySlideIn 0.8s ease-out forwards;
+}
+
+/* Pathway specific animation with scale */
+@keyframes pathwaySlideIn {
+    0% {
+        opacity: 0;
+        transform: translateY(30px) scale(0.95);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Benefits Section Animations */
+.benefits-animate {
+    opacity: 0;
+}
+
+.benefits-animate.animate-in {
+    animation: wordSlideUp 0.6s ease-out forwards;
+}
+
+.benefits-left.animate-in {
+    animation: slideInLeft 0.8s ease-out forwards;
+}
+
+.benefits-right.animate-in {
+    animation: slideInRight 0.8s ease-out forwards;
+}
+
+/* CTA Section 3 Animations */
+.cta3-animate {
+    opacity: 0;
+}
+
+.cta3-animate.animate-in {
+    animation: wordSlideUp 0.6s ease-out forwards;
+}
+
+.cta3-text.animate-in {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+.cta3-buttons-group.animate-in {
+    animation: buttonSlideUp 0.8s ease-out forwards;
+}
+
 /* ------------------- Contact Page ---------------------- */
 
 .contact-details .contact-grid {
@@ -2054,6 +2421,28 @@ footer .contact-details img {
   .contact-details .contact-grid {
     grid-template-columns: 1fr;
   }
+}
+
+/* Contact Details Section Animations */
+.contact-animate {
+    opacity: 0;
+}
+
+.contact-animate.animate-in {
+    animation: wordSlideUp 0.6s ease-out forwards;
+}
+
+.contact-info-left.animate-in {
+    animation: slideInLeft 0.8s ease-out forwards;
+}
+
+.contact-form-right.animate-in {
+    animation: slideInRight 0.8s ease-out forwards;
+}
+
+.contact-list.animate-in,
+.contact-steps.animate-in {
+    animation: fadeIn 0.8s ease-out forwards;
 }
 
 /* ------------------- About Page ---------------------- */
@@ -2134,6 +2523,19 @@ body {
   font-size: 0.95rem;
 }
 
+/* Mission Section Animations */
+.mission-animate {
+    opacity: 0;
+}
+
+.mission-animate.animate-in {
+    animation: wordSlideUp 0.6s ease-out forwards;
+}
+
+.mission-card-item.animate-in {
+    animation: cardSlideUp 0.8s ease-out forwards;
+}
+
 /* Journey Timeline Section */
 .journey-section {
   width: 100%;
@@ -2206,6 +2608,31 @@ body {
   color: #666;
   line-height: 1.6;
   margin-bottom: 0;
+}
+
+/* Journey Section Animations */
+.journey-animate {
+    opacity: 0;
+}
+
+.journey-animate.animate-in {
+    animation: wordSlideUp 0.6s ease-out forwards;
+}
+
+.journey-item.animate-in {
+    animation: timelineSlideIn 0.8s ease-out forwards;
+}
+
+/* Timeline specific animation */
+@keyframes timelineSlideIn {
+    0% {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
 }
 
 /* Team Section */
@@ -2282,6 +2709,19 @@ body {
   font-size: 0.9rem;
 }
 
+/* Team Section Animations */
+.team-animate {
+    opacity: 0;
+}
+
+.team-animate.animate-in {
+    animation: wordSlideUp 0.6s ease-out forwards;
+}
+
+.team-card-item.animate-in {
+    animation: cardSlideUp 0.8s ease-out forwards;
+}
+
 /* Achievements Section */
 .achievements-section {
   width: 100%;
@@ -2340,6 +2780,31 @@ body {
   margin-bottom: 0;
 }
 
+/* Achievements Section Animations */
+.achievements-animate {
+    opacity: 0;
+}
+
+.achievements-animate.animate-in {
+    animation: wordSlideUp 0.6s ease-out forwards;
+}
+
+.achievement-item.animate-in {
+    animation: scaleUp 0.8s ease-out forwards;
+}
+
+/* Scale up animation for achievement cards */
+@keyframes scaleUp {
+    0% {
+        opacity: 0;
+        transform: scale(0.8) translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
 /* Why Us - About Page Section */
 .why-us-about-section {
   width: 100%;
@@ -2386,6 +2851,31 @@ body {
   color: #666;
   line-height: 1.6;
   font-size: 0.95rem;
+}
+
+/* Why Us About Section Animations */
+.why-us-about-animate {
+    opacity: 0;
+}
+
+.why-us-about-animate.animate-in {
+    animation: wordSlideUp 0.6s ease-out forwards;
+}
+
+.feature-item-anim.animate-in {
+    animation: featureSlideIn 0.7s ease-out forwards;
+}
+
+/* Feature item specific animation */
+@keyframes featureSlideIn {
+    0% {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
 }
 
 /* Responsive Design for About Page */
@@ -3030,4 +3520,21 @@ body {
     flex-direction: column;
     gap: 20px;
   }
+}
+
+/* CTA Section 2 Animations */
+.cta2-animate {
+    opacity: 0;
+}
+
+.cta2-animate.animate-in {
+    animation: wordSlideUp 0.6s ease-out forwards;
+}
+
+.cta2-text.animate-in {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+.cta2-buttons-group.animate-in {
+    animation: buttonSlideUp 0.8s ease-out forwards;
 }
